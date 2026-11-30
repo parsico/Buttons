@@ -74,3 +74,10 @@
 [Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
 
 [Link]: # 'Link with example title.'
+
+## Tips
+
+- Keep the badge label short; `style=for-the-badge` and `style=flat-square` both read well.
+- Use one accent colour per row so a set of badges looks like one unit.
+- Pick `logo` and `logoColor` values from [Simple Icons](https://simpleicons.org) for brand-correct icons.
+- Keep the image alt text meaningful so the link stays accessible.
